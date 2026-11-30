@@ -124,7 +124,7 @@ GA4, Search Console and Drive never use an ad account slot. Current details: [ge
 - Website: [getadsync.com](https://getadsync.com)
 - Guides: [getadsync.com/guides](https://getadsync.com/guides)
 - Security: [getadsync.com/security](https://getadsync.com/security)
-- Support: [team@adgolabs.com](mailto:team@adgolabs.com)
+- Support: [support@getadsync.com](mailto:support@getadsync.com)
 
 AdSync is made by Adgo Interactive and is not affiliated with Meta, Google or any other platform named here. Product names belong to their owners.
 
