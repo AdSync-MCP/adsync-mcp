@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "adsync": {
+      "url": "https://mcp.getadsync.com/mcp/compact"
+    }
+  }
+}
