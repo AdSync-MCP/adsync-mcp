@@ -8,6 +8,6 @@ jobs:
   json:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Validate JSON manifests and client configs
         run: for f in server.json glama.json clients/*.json; do python3 -m json.tool "$f" > /dev/null || exit 1; echo "ok $f"; done
