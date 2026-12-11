@@ -6,6 +6,8 @@ AdSync MCP is the hosted [Model Context Protocol](https://modelcontextprotocol.i
 
 This repository holds setup instructions, client configs, the MCP Registry manifest and ready-to-use prompts. The server is hosted by AdSync; there is nothing to install or run.
 
+**Pricing:** Free (2 ad accounts, 50 tool calls a week), Pro US$20/month (6 ad accounts, unlimited calls, 14-day trial), Team US$99/month (25 shared ad accounts, up to 5 people). See [Plans](#plans).
+
 ```
 https://mcp.getadsync.com/
 ```
