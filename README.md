@@ -1,6 +1,6 @@
 # AdSync MCP
 
-Connect Meta Ads and Google Ads to Claude, ChatGPT, Claude Code, Cursor and Codex. Scoped access, paused by default, every call logged.
+Connect Meta Ads and Google Ads to Claude, ChatGPT, Claude Code, Grok Build (formerly Cursor), Grok Bot and Codex. Scoped access, paused by default, every call logged.
 
 AdSync MCP is the hosted [Model Context Protocol](https://modelcontextprotocol.io) server behind [AdSync](https://getadsync.com). You connect your ad platforms once with OAuth in the AdSync dashboard, then add one connector URL to your AI assistant. The assistant can report, audit and make changes within the access you choose.
 
@@ -56,11 +56,19 @@ Settings, then Apps, then Advanced settings, and turn on Developer mode. Create 
 https://mcp.getadsync.com/mcp/compact
 ```
 
-ChatGPT, Cursor and Codex load every tool up front, so they use the compact link, which finds the right tool when you ask.
+ChatGPT, Grok Build and Codex load every tool up front, so they use the compact link, which finds the right tool when you ask.
 
-### Cursor
+### Grok Build (formerly Cursor)
 
-Merge [`clients/cursor-mcp.json`](clients/cursor-mcp.json) into `~/.cursor/mcp.json`, then open Cursor Settings, then MCP, and click **Needs login** next to `adsync`.
+Merge [`clients/cursor-mcp.json`](clients/cursor-mcp.json) into `~/.cursor/mcp.json` (Grok Build kept Cursor's folder name). Then open **Customize** in the sidebar, find `adsync` and sign in.
+
+### Grok Bot
+
+Open [Plugins in the Grok dashboard](https://grok.com/dashboard/plugins) and pick **Team** or **Personal**. Click **Create**, then **Custom MCP**. Name it `AdSync`, keep Transport on HTTP, paste the URL, leave the headers and OAuth fields blank, then click **Add server**. Sign in when Grok asks.
+
+```
+https://mcp.getadsync.com/
+```
 
 ### Codex
 
