@@ -6,7 +6,7 @@ AdSync MCP is the hosted [Model Context Protocol](https://modelcontextprotocol.i
 
 This repository holds setup instructions, client configs, the MCP Registry manifest and ready-to-use prompts. The server is hosted by AdSync; there is nothing to install or run.
 
-**Pricing:** Free (2 ad accounts, 50 tool calls a week), Pro US$20/month (6 ad accounts, unlimited calls, 14-day trial), Team US$99/month (25 shared ad accounts, up to 5 people). See [Plans](#plans).
+**Pricing:** Free (2 ad accounts, 50 tool calls a week), Pro US$20/month (6 ad accounts, unlimited calls, 14-day trial), Team US$88/month (20 shared ad accounts, up to 5 people). See [Plans](#plans).
 
 ```
 https://mcp.getadsync.com/
@@ -122,9 +122,9 @@ Ready-to-use prompts in [`prompts/`](prompts):
 
 | | Free | Pro | Team |
 | --- | --- | --- | --- |
-| Price | US$0 | US$20/month | US$99/month |
+| Price | US$0 | US$20/month | US$88/month |
 | People | 1 | 1 | Up to 5 |
-| Ad accounts | 2 | 6 | 25, shared |
+| Ad accounts | 2 | 6 | 20, shared |
 | Tool calls | 50 a week | Unlimited | Unlimited |
 
 GA4, Search Console and Drive never use an ad account slot. Current details: [getadsync.com/pricing](https://getadsync.com/pricing).
